@@ -8,4 +8,4 @@ Use case diagram
 
 Class diagram
 -------------
-TBD
+![Class diagram](https://raw.githubusercontent.com/msimacek/PA165-LibraryManager/master/doc/class-diagram.png)
