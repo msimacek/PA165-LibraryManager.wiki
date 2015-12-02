@@ -19,6 +19,6 @@
 
 If you have some fixes in branch on your commits or there is some not well created description, you can edit it by following this steps:
 
-   (branch)$ git rebase --interactive master
+    (branch)$ git rebase --interactive master
 
 It allows you to edit completly your commits, but also you can delete your commits. All changes done by this are not reversable, so be very carefull with this tool.
