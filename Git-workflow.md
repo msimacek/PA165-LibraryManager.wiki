@@ -17,8 +17,8 @@
 
 ### Edit branch:
 
-If you have some fixes in branch on yours commits or there is some not well created description and you did not put it yet into remote repozitory, you can edit it by following this steps:
+If you have some fixes of your commits in branch or if there is a description which is done incorrectly, and you have not put it yet into remote repository, you can edit it by following this step:
 
     (branch)$ git rebase --interactive master
 
-It allows you to edit completly your commits, but also you can delete your commits. All changes done by this are not reversable, so be very carefull with this tool.
+It allows you to edit completly your commits, but you can also delete your commits. All changes done by this are not reversable, so be very carefull with this tool.
