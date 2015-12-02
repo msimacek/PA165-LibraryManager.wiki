@@ -17,7 +17,7 @@
 
 ### Edit branch:
 
-If you have some fixes in branch on your commits or there is some not well created description, you can edit it by following this steps:
+If you have some fixes in branch on yours commits or there is some not well created description and you did not put it yet into remote repozitory, you can edit it by following this steps:
 
     (branch)$ git rebase --interactive master
 
