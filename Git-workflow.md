@@ -1,21 +1,21 @@
 # WorkFlow:
 
-## Create new branch:
+### Create new branch:
 
-  (master)$ git pull 
-  (master)$ git checkout -b "new_branch_name" 
-  (new_branch_name)$
+    (master)$ git pull 
+    (master)$ git checkout -b "new_branch_name" 
+    (new_branch_name)$
 
-## Push branch to origin:
+### Push branch to origin:
 
-  (branch)$ git checkout master
-  (master)$ git pull
-  (master)$ git checkout branch
-  (branch)$ git rebase master
-  (branch)$ "solve merge conflicts"
-  (branch)$ git push origin branch
+    (branch)$ git checkout master
+    (master)$ git pull
+    (master)$ git checkout branch
+    (branch)$ git rebase master
+    (branch)$ "solve merge conflicts"
+    (branch)$ git push origin branch
 
-## Edit branch:
+### Edit branch:
 
 If you have some fixes in branch on your commits or there is some not well created description, you can edit it by following this steps:
  (branch)$ git rebase --interactive master
